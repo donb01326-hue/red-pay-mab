@@ -18,10 +18,10 @@ const PaymentInstructions = () => {
   const [loading, setLoading] = useState(false);
   const [showFailure, setShowFailure] = useState(false);
 
-  const amount = "6,700";
-  const accountNumber = "1279468483";
-  const bankName = "SMART CASH";
-  const accountName = "EZEKIEL AYEBANUA";
+  const amount = "9,250";
+  const accountNumber = "7040335005";
+  const bankName = "MOMO PSB";
+  const accountName = "MUMINU AHMEDU ";
   const referenceId = `REF${Date.now()}`;
 
   const copyToClipboard = (text: string, field: string) => {
